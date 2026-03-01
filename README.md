@@ -127,6 +127,8 @@ Levels 8 and above vary drastically from company to company. Organizations of di
 
 * [How to Be Good at Performance Appraisals](https://store.hbr.org/product/how-to-be-good-at-performance-appraisals-simple-effective-done-right/10295): Dick Grote explains in simple terms how to define job responsibilities and how to evaluate performance (results and behaviors).
 
+* [AI Interview Coach](https://em-tools.io/interview-prep): Voice-based AI behavioral interview practice for engineering managers and software engineers. Practice behavioral interview questions for engineering managers with AI-powered feedback.
+
 # Other Pages
 
 * [**Developer**](Developer.md)
