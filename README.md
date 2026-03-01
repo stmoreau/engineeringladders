@@ -129,6 +129,8 @@ Levels 8 and above vary drastically from company to company. Organizations of di
 
 * [AI Interview Coach](https://em-tools.io/interview-prep): Voice-based AI behavioral interview practice for engineering managers and software engineers. Practice behavioral interview questions for engineering managers with AI-powered feedback.
 
+* [Blog for Engineering Managers](https://blog4ems.com): Practical guidance, templates, and resources for engineering managers with weekly insights on hiring, talent management, and leadership development.
+
 # Other Pages
 
 * [**Developer**](Developer.md)
